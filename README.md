@@ -46,20 +46,20 @@
 
 ## 🧩 Feature matrix
 
-| Signal | Module | What it does |
-|:---:|---|---|
-| 🤖 | **Full Auto** | Runs the complete reconnaissance pipeline from one URL |
-| 🎯 | **Custom Selector** | Extracts text or attributes using CSS selectors |
-| 📊 | **Table Extract** | Converts HTML tables into structured rows and columns |
-| 🧬 | **Multi Selector** | Collects multiple named selectors in one operation |
-| 🧠 | **Page Intelligence** | Maps metadata, technology clues, content, links, and assets |
-| 📡 | **Network Recon** | Collects WHOIS, DNS, port, OS, and TLS signals |
-| 🕳️ | **Hidden Data Mining** | Finds comments, `data-*` attributes, internal IPs, and exposed patterns |
-| 🧯 | **Security Review** | Checks headers, misconfiguration clues, CVE signals, and attack surface |
-| 🔎 | **Live Filters** | Narrows Full Auto findings by category |
-| 📦 | **Export Engine** | Writes collected results to CSV or JSON |
-| ↔️ | **Flexible UI** | Scrolls horizontally when controls or result columns exceed the viewport |
-| 🧾 | **Activity Log** | Shows scan progress and keeps operational feedback separate from results |
+| Signal | Module                 | What it does                                                             |
+| :----: | ---------------------- | ------------------------------------------------------------------------ |
+|   🤖   | **Full Auto**          | Runs the complete reconnaissance pipeline from one URL                   |
+|   🎯   | **Custom Selector**    | Extracts text or attributes using CSS selectors                          |
+|   📊   | **Table Extract**      | Converts HTML tables into structured rows and columns                    |
+|   🧬   | **Multi Selector**     | Collects multiple named selectors in one operation                       |
+|   🧠   | **Page Intelligence**  | Maps metadata, technology clues, content, links, and assets              |
+|   📡   | **Network Recon**      | Collects WHOIS, DNS, port, OS, and TLS signals                           |
+|   🕳️   | **Hidden Data Mining** | Finds comments, `data-*` attributes, internal IPs, and exposed patterns  |
+|   🧯   | **Security Review**    | Checks headers, misconfiguration clues, CVE signals, and attack surface  |
+|   🔎   | **Live Filters**       | Narrows Full Auto findings by category                                   |
+|   📦   | **Export Engine**      | Writes collected results to CSV or JSON                                  |
+|   ↔️   | **Flexible UI**        | Scrolls horizontally when controls or result columns exceed the viewport |
+|   🧾   | **Activity Log**       | Shows scan progress and keeps operational feedback separate from results |
 
 <details>
 <summary><strong>🛰️ Expand the reconnaissance flow</strong></summary>
@@ -85,7 +85,7 @@ flowchart LR
 ### 1️⃣ Clone and enter the matrix
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/webscraper-recon-pro.git
+git clone https://github.com/HenokhYeremia/webscraper-recon-pro.git
 cd webscraper-recon-pro
 ```
 
