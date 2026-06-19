@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.exe
+*.egg-info/
+.vscode/
+.idea/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Scraping output / potentially sensitive collected data
+*.csv
+*.json
+*.log
+
+# OS files and test caches
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Keep the canonical build configuration only
+WebScraperPro.spec

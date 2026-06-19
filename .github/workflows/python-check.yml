@@ -1,0 +1,29 @@
+name: "🧪 Python Check"
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  syntax-check:
+    runs-on: windows-latest
+    steps:
+      - name: "📥 Checkout"
+        uses: actions/checkout@v4
+
+      - name: "🐍 Setup Python"
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: "📦 Install dependencies"
+        run: python -m pip install -r requirements.txt
+
+      - name: "🔎 Compile all modules"
+        run: python -m py_compile main.py scraper.py scraper_core.py scraper_recon.py scraper_network.py
