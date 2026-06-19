@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Python-3.10%2B-00ff9d?style=for-the-badge&amp;logo=python&amp;logoColor=020617" alt="Python 3.10+" />
   <img src="https://img.shields.io/badge/PySide6-Neon_UI-00d9ff?style=for-the-badge&amp;logo=qt&amp;logoColor=020617" alt="PySide6" />
   <img src="https://img.shields.io/badge/Platform-Windows-b026ff?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/License-Apache_2.0-f97316?style=for-the-badge&amp;logo=apache&amp;logoColor=white" alt="Apache License 2.0" />
   <img src="https://img.shields.io/badge/Status-READY-22c55e?style=for-the-badge" alt="Status ready" />
 </p>
 
@@ -164,6 +165,12 @@ The operator is responsible for every target and action. This project is intende
 ## 🤝 Contributing
 
 Issues and pull requests are welcome when they include a clear reproduction, scoped change, and verification notes. Keep modules focused, preserve the worker-thread UI model, and run the pre-push check before opening a PR. 🧪
+
+## 📜 License
+
+Licensed under the **Apache License 2.0**. You may use, modify, and distribute this project under its terms. Keep the license and attribution notices with redistributed copies. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+The license grants software rights; it does not authorize scanning systems without permission. The legal and ethical requirements above still apply to every operator. 🛡️
 
 ---
 
